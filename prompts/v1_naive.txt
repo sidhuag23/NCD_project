@@ -1,0 +1,5 @@
+Tell me what this patient meant. The patient is replying to a hospital appointment reminder.
+
+Message: {message}
+
+Is the patient coming or not?

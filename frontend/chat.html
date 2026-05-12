@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NCD Reminder — Patient Chat</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="chat-page">
+  <header class="chat-header">
+    <div class="avatar" id="avatar">?</div>
+    <div>
+      <div class="name" id="patientName">Loading…</div>
+      <div class="sub" id="patientSub">—</div>
+    </div>
+    <div class="spacer"></div>
+
+    <label class="sub" for="patientPicker">Patient:</label>
+    <select id="patientPicker"></select>
+
+    <label class="sub" for="promptPicker">Prompt:</label>
+    <select id="promptPicker">
+      <option value="v1_naive">v1 naive</option>
+      <option value="v2_structured">v2 structured</option>
+      <option value="v3_role_based">v3 role-based</option>
+      <option value="v4_refined" selected>v4 refined</option>
+    </select>
+
+    <label class="sub" for="langPicker">Lang:</label>
+    <select id="langPicker">
+      <option value="en-IN">English (IN)</option>
+      <option value="hi-IN">Hindi</option>
+      <option value="ml-IN">Malayalam (limited)</option>
+    </select>
+
+    <a href="/dashboard">ASHA dashboard →</a>
+  </header>
+
+  <div id="chatWindow" class="chat-window"></div>
+
+  <div class="malayalam-row">
+    <span>Malayalam pre-transcribed samples (voice limited in browsers):</span>
+    <select id="malayalamSelect"><option value="">— pick a sample —</option></select>
+    <button id="loadMalayalam" type="button">Insert</button>
+  </div>
+
+  <form id="chatForm" class="chat-input">
+    <button type="button" id="micBtn" class="mic" title="Voice input">🎙</button>
+    <input id="msgInput" type="text" placeholder="Type your reply (or tap mic)…" autocomplete="off">
+    <button type="submit" title="Send">➤</button>
+  </form>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

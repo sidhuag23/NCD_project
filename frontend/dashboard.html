@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASHA Worker Dashboard — NCD Adherence</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="dash-page">
+  <div class="dash-header">
+    <div>
+      <h1>ASHA worker dashboard</h1>
+      <div class="sub">Patients who replied to today's reminder. HIGH-risk = call them.</div>
+    </div>
+    <div class="spacer"></div>
+    <button id="refreshBtn" type="button">Refresh</button>
+    <a href="/">← Patient chat</a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="num" id="statTotal">0</div><div class="lbl">Total replies</div></div>
+    <div class="stat HIGH"><div class="num" id="statHigh">0</div><div class="lbl">High risk</div></div>
+    <div class="stat MEDIUM"><div class="num" id="statMedium">0</div><div class="lbl">Medium risk</div></div>
+    <div class="stat LOW"><div class="num" id="statLow">0</div><div class="lbl">Low risk</div></div>
+  </div>
+
+  <div class="filters">
+    <button data-filter="ALL" class="active" type="button">All</button>
+    <button data-filter="FLAGGED" type="button">Needs follow-up</button>
+    <button data-filter="HIGH" type="button">High</button>
+    <button data-filter="MEDIUM" type="button">Medium</button>
+    <button data-filter="LOW" type="button">Low</button>
+  </div>
+
+  <div id="interactionList"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

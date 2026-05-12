@@ -1,0 +1,12 @@
+A patient has replied to an appointment reminder. Classify the reply and return ONLY a JSON object with these fields:
+
+- intent: one of CONFIRM, CANCEL, RESCHEDULE, UNCLEAR
+- barrier: one of TRANSPORT, FINANCIAL, FORGOT, FEELING_FINE, OTHER, or null
+- risk_level: one of HIGH, MEDIUM, LOW
+- confidence: number between 0.0 and 1.0
+- reasoning: one short sentence
+
+Patient message:
+{message}
+
+Return JSON only. No prose, no markdown.

@@ -1,0 +1,11 @@
+.env
+key.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+eval/results/*.json
+eval/results/*.csv
+!eval/results/.gitkeep
+data/interactions.json

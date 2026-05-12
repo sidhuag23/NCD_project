@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mal_001",
+    "audio_label": "Asha Nair · 58 · Hypertension",
+    "malayalam": "ഡോക്ടറേ, എനിക്ക് ഇപ്പോള്‍ സുഖമാണ്. നാളെ വരാന്‍ പറ്റില്ല.",
+    "transliteration": "Doctore, enikku ippol sukham aanu. Naale varan pattilla.",
+    "english_gloss": "Doctor, I am feeling fine now. I can't come tomorrow.",
+    "expected": {"intent": "CANCEL", "barrier": "FEELING_FINE", "risk_level": "HIGH"}
+  },
+  {
+    "id": "mal_002",
+    "audio_label": "Ramesh Kumar · 64 · Diabetes",
+    "malayalam": "ബസ്സിന് കാശില്ല സാറേ, ഈ ആഴ്ച വരാന്‍ കഴിയില്ല.",
+    "transliteration": "Bassin kaashilla saare, ee aazhcha varan kazhiyilla.",
+    "english_gloss": "No money for the bus sir, can't come this week.",
+    "expected": {"intent": "CANCEL", "barrier": "FINANCIAL", "risk_level": "HIGH"}
+  },
+  {
+    "id": "mal_003",
+    "audio_label": "Lakshmi Devi · 71 · HTN+DM",
+    "malayalam": "നാളെ ഞാന്‍ വരും, പത്ത് മണിക്ക് അവിടെ എത്തും.",
+    "transliteration": "Naale njan varum, paththu manikku avide ethum.",
+    "english_gloss": "I will come tomorrow, will reach there by ten.",
+    "expected": {"intent": "CONFIRM", "barrier": null, "risk_level": "LOW"}
+  },
+  {
+    "id": "mal_004",
+    "audio_label": "Vijay Menon · 67 · COPD",
+    "malayalam": "നാളെ പറ്റില്ല ഡോക്ടറേ, അടുത്ത തിങ്കളാഴ്ച ആക്കാമോ?",
+    "transliteration": "Naale pattilla doctore, aduttha thinkalaazhcha aakkaamo?",
+    "english_gloss": "Tomorrow won't work doctor, can we make it next Monday?",
+    "expected": {"intent": "RESCHEDULE", "barrier": null, "risk_level": "MEDIUM"}
+  },
+  {
+    "id": "mal_005",
+    "audio_label": "Kamala Bai · 73 · Hypertension",
+    "malayalam": "മകന്‍ ഊരില്‍ ഇല്ല, വണ്ടി ഇല്ല, എങ്ങനെ വരും?",
+    "transliteration": "Makan oril illa, vandi illa, engane varum?",
+    "english_gloss": "My son is not in town, no vehicle, how can I come?",
+    "expected": {"intent": "CANCEL", "barrier": "TRANSPORT", "risk_level": "HIGH"}
+  }
+]
